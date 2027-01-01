@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: IamNithishPrasanna
+    runtime: static
+    buildCommand: "echo Static portfolio"
+    staticPublishPath: ./dist
+    autoDeployTrigger: commit
